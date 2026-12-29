@@ -19,6 +19,14 @@ See [FINDINGS.md](FINDINGS.md) for the evidence, measurement plan and limits.
 
 **[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/preetha.venkatanarayanan/viz/B2BSaaSPlatformDashboard/Dashboard1)**
 
+**Summary**
+
+![Summary dashboard](work/Dashboard1.png)
+
+**Explore the funnel**
+
+![Funnel explorer with filters](work/Dashboard2.png)
+
 ## Approach
 
 1. Checked data quality, including an activation flag that was wrong for 119 accounts.
@@ -35,6 +43,7 @@ See [FINDINGS.md](FINDINGS.md) for the evidence, measurement plan and limits.
 |---|---|
 | `work/analysis.ipynb` | Full analysis |
 | `work/*.csv` | Summary tables exported for the dashboard |
+| `work/Dashboard1.png`, `work/Dashboard2.png` | Dashboard screenshots |
 | `data/accounts.csv` | One row per account, corrected activation flags |
 | `data/accounts_original.csv` | Original file, kept to show the flag error |
 | `data/funnel_events.csv` | One row per funnel step reached |
