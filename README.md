@@ -17,7 +17,7 @@ See [FINDINGS.md](FINDINGS.md) for the evidence, measurement plan and limits.
 
 ## Dashboard
 
-![Activation dashboard](work/dashboard.png)
+**[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/preetha.venkatanarayanan/viz/B2BSaaSPlatformDashboard/Dashboard1)**
 
 ## Approach
 
@@ -35,7 +35,6 @@ See [FINDINGS.md](FINDINGS.md) for the evidence, measurement plan and limits.
 |---|---|
 | `work/analysis.ipynb` | Full analysis |
 | `work/*.csv` | Summary tables exported for the dashboard |
-| `work/dashboard.png` | Dashboard image |
 | `data/accounts.csv` | One row per account, corrected activation flags |
 | `data/accounts_original.csv` | Original file, kept to show the flag error |
 | `data/funnel_events.csv` | One row per funnel step reached |
